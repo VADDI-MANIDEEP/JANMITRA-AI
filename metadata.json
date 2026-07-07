@@ -1,0 +1,12 @@
+{
+  "name": "Remix: JanMitra AI",
+  "description": "AI-Powered Constituency Intelligence Platform for Smarter Governance",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
